@@ -1,0 +1,10 @@
+myenv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.ipynb
+test_payload.json
+verify_json.py
+.git/
+.vscode/
+.gemini/
